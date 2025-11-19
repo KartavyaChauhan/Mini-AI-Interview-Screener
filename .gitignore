@@ -1,0 +1,8 @@
+﻿.venv
+__pycache__/
+.env
+*.pyc
+.vscode/
+.idea/
+pip-log.txt
+*.egg-info
